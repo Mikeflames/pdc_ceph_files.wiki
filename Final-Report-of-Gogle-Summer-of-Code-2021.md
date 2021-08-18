@@ -13,6 +13,9 @@ Firstly, In the Community Bonding Period, I learned to use Ceph Functionality an
 Also used Ceph Dashboard which helps us to know the overall status of the Cluster.
 
 ### ![image](https://user-images.githubusercontent.com/68697857/129323464-696c8724-75f6-457a-b210-19e53eee4c81.png)
+## Features Description : 
+### * For pdc_server data I have stored it in regions which Consists of Batches as objects ,where each batch object is of same size.So in rados data is stored in object id's starting from object name  like : " obj_id_reg_id_batch " . 
+### * In pdc there are 3 dimensions so I have associated  'ndim 'as Extended attribute to object name with " obj_id_0_0 " with Batch : 0 .
 ## Main Features Which I have added to the Existing Codebase of PDC,links to the file will show the Changed files with my Commits :
 1. Write the code for connection of Ceph_Rados to the PDC_Server with change in [pdc_server.c](https://github.com/hpc-io/pdc/pull/38/files#diff-877c02e3c8e3485b223030644b5c07ffbdd12bdbd3060b9aaadcd94088a03912)
 2. Write the Read and Write Functions of pdc_server_rados_write() and pdc_server_rados_read() for pdc_data_calls with change in [pdc_server_data.c](https://github.com/hpc-io/pdc/pull/38/files#diff-f41964bfe9c76b6da8f033dd6b731a32b8938077aaf346f2c4c6c6710b0eff58)
